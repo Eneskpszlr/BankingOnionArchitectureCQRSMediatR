@@ -7,11 +7,11 @@
 
         // Relations
         public int CustomerId { get; set; }
-        public Customer Customer { get; set; }
+        public virtual Customer Customer { get; set; }
         public int BranchId { get; set; }
-        public Branch Branch { get; set; }
+        public virtual Branch Branch { get; set; }
 
         // Navigation
-        public List<Transaction> Transactions { get; set; } = new();
+        public virtual List<Transaction> Transactions { get; set; }
     }
 }

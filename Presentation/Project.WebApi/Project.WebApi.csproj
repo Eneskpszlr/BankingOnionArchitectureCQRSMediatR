@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Core\Project.Application\Project.Application.csproj" />
+    <ProjectReference Include="..\..\Infrastructure\InnerInfrastructure\Project.InnerInfrastructure.csproj" />
+    <ProjectReference Include="..\..\Infrastructure\PresentationContract\Project.PresentationContract.csproj" />
+    <ProjectReference Include="..\..\Infrastructure\Project.Persistence\Project.Persistence.csproj" />
+    <ProjectReference Include="..\..\Infrastructure\ValidatorStructor\Project.ValidatorStructor.csproj" />
+  </ItemGroup>
+
+</Project>

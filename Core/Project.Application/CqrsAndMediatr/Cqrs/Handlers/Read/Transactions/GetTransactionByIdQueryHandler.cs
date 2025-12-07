@@ -1,6 +1,7 @@
 ﻿using MediatR;
 using Project.Application.CqrsAndMediatr.Cqrs.Queries.Transactions;
 using Project.Application.CqrsAndMediatr.Cqrs.Results.ReadResults.Transactions;
+using Project.Application.Exceptions;
 using Project.Contract.RepositoryInterfaces;
 
 namespace Project.Application.CqrsAndMediatr.Cqrs.Handlers.Read.Transactions

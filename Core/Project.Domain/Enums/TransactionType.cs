@@ -4,6 +4,7 @@
     {
         Deposit = 1,
         Withdraw = 2,
-        Transfer = 3
+        Transfer = 3,
+        TransferReceived = 4
     }
 }

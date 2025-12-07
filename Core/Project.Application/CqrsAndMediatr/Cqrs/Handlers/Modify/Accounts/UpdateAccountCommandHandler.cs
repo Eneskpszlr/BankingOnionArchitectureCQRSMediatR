@@ -1,6 +1,7 @@
 ﻿using MediatR;
 using Project.Application.CqrsAndMediatr.Cqrs.Commands.Accounts;
 using Project.Application.CqrsAndMediatr.Cqrs.Results.WriteResults.Accounts;
+using Project.Application.Exceptions;
 using Project.Contract.RepositoryInterfaces;
 using Project.Domain.Enums;
 using System;

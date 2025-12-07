@@ -11,9 +11,9 @@
 
         // Relation
         public int BranchId { get; set; }
-        public Branch Branch { get; set; }
+        public virtual Branch Branch { get; set; }
 
         // Navigation
-        public List<Account> Accounts { get; set; } = new();
+        public virtual List<Account> Accounts { get; set; } = new();
     }
 }

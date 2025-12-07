@@ -3,6 +3,7 @@
     using MediatR;
     using Project.Application.CqrsAndMediatr.Cqrs.Commands.Branches;
     using Project.Application.CqrsAndMediatr.Cqrs.Results.WriteResults.Branches;
+    using Project.Application.Exceptions;
     using Project.Contract.RepositoryInterfaces;
     using Project.Domain.Enums;
 

@@ -6,6 +6,7 @@
         public string Address { get; set; }
 
         // Navigation
-        public List<Customer> Customers { get; set; } = new();
+        public virtual List<Customer> Customers { get; set; }
+        public virtual List<Account> Accounts { get; set; }
     }
 }

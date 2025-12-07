@@ -1,6 +1,7 @@
 ﻿using MediatR;
 using Project.Application.CqrsAndMediatr.Cqrs.Commands.Customers;
 using Project.Application.CqrsAndMediatr.Cqrs.Results.WriteResults.Customers;
+using Project.Application.Exceptions;
 using Project.Contract.RepositoryInterfaces;
 
 namespace Project.Application.CqrsAndMediatr.Cqrs.Handlers.Modify.Customers

@@ -10,7 +10,7 @@ namespace Project.Domain.Entities
         public int? TargetAccountId { get; set; } // Transfer için
         public string Description { get; set; }
 
-        public Account Account { get; set; }
-        public Account TargetAccount { get; set; }
+        public virtual Account Account { get; set; }
+        public virtual Account TargetAccount { get; set; }
     }
 }

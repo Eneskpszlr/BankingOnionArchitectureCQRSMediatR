@@ -7,18 +7,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="14.0.0" />
     <PackageReference Include="MediatR" Version="14.0.0" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\Project.Contract\Project.Contract.csproj" />
     <ProjectReference Include="..\Project.Domain\Project.Domain.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="DtoClasses\" />
-    <Folder Include="DtoInterfaces\" />
-    <Folder Include="ManagerInterfaces\" />
   </ItemGroup>
 
 </Project>
